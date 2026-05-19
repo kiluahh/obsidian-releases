@@ -27557,5 +27557,12 @@
     "author": "Jaroslav Krčál",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Visualize tasks across your vault in a 5-quadrant Eisenhower matrix (DO / DECIDE / DELEGATE / DELETE / OPEN). Reads and writes standard task syntax — tags, due/start/done dates, and priority emoji.",
     "repo": "krcaljaroslav/4D-eisenhower-matrix"
+  },
+  {
+    "id": "notebrain",
+    "name": "Notebrain",
+    "author": "kiluahh",
+    "description": "AI Agent inside your notes. Press Mod+Shift+Enter to chat with DeepSeek directly in any note.",
+    "repo": "kiluahh/notebrain"
   }
 ]
